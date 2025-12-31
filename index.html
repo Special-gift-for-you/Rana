@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1e2e">
+  <title>Special Gift 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+<div class="dental-layer">
+  <span class="dental-icon d1">🏃‍♀️</span>
+  <span class="dental-icon d2">⚽</span>
+  <span class="dental-icon d3">🏋️‍♀️</span>
+</div>
+
+
+<div class="app">
+
+  <!-- Page 1 : Login -->
+  <div class="card login" id="page1">
+    <div class="year-box">2026</div>
+    <div class="tree-emoji">🎄</div>
+    <h1 class="title">Special Gift</h1>
+
+    <input type="password" id="password" placeholder="😍تاريخ عيد ميلادك يرنون">
+    <button onclick="goNext()">دخول</button>
+
+    <div class="icons">💕 👩🏻‍🤝‍🧑🏼 ⚽ 🏃‍♀️</div>
+  </div>
+
+  <!-- Page 2 : Message -->
+  <div class="card hidden" id="page2">
+    <h2>سنة جديدة… وإنتي مش بس صاحبتي، إنتي أخت 🤍</h2>
+
+      <p>
+بداية سنة جديدة،  
+وحابب أتمنالك سنة كويسة،  
+وفيها خير وراحة ونجاح،  
+وتكون أحسن من اللي قبلها إن شاء الله.  
+
+طريقك مش سهل،  
+ومحتاج مجهود والتزام،  
+وتعب واستمرار،  
+بس إنتي دايمًا مكملة ومجتهدة،  
+وعمرك ما قصّرِتي.  
+
+كل يوم دراسة،  
+وكل تمرين،  
+بيأكد إن اللي بتعمليه  
+له نتيجة كويسة قدّام.  
+
+مش أي حد يكمل،  
+ولا أي حد يستحمل،  
+بس اللي جدع وملتزم  
+بيوصل في الآخر.  
+
+السنة دي مرحلة جديدة،  
+وخطوة مهمة،  
+وإن شاء الله تعدّيها  
+بنجاح وتوفيق.  
+
+أنتِ شخصية جدعة ومحترمة،  
+وتستاهلي كل خير،  
+وأتمنالك أيام أحسن،  
+وتوفيق دايم،  
+وتوصلي للي بتتمنيه  
+</p>
+
+<!-- Study Quotes -->
+<div class="study-quotes">
+  <p>• الاستمرار أهم من السرعة</p>
+  <p>• كل تمرين خطوة لقدّام</p>
+    <p>• تربية رياضية محتاجة عزيمة وانضباط… وإنتي قدها 🤍🏃‍♀️</p>
+</div>
+
+
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">كمّلي</span>
+    </div>
+
+    <button onclick="goNext2()">كملي  </button>
+  </div>
+
+  <!-- Page 3 : Final -->
+  <div class="card special-bg hidden" id="page3">
+    <h1 class="name">Rana 🤍</h1>
+
+    <p class="final-message">
+مش بعرف أتكلم كتير،  
+بس حابب أقولك إنك شخص محترم  
+وصحبة كويسة فعلًا.  
+
+الفترة اللي فاتت  
+كانت كفاية تبيّن  
+إن الاجتهاد والاستمرار  
+دايمًا ليهم نتيجة.  
+
+بتكمّلي في طريقك  
+بهدوء والتزام،  
+ومن غير دوشة،  
+وده في حد ذاته حاجة تُحترم.  
+
+اللي بتعمليه مش سهل،  
+ومحتاج صبر ومجهود،  
+وإنتي مكملة بشكل يحسبلك.  
+
+أتمنالك دايمًا  
+توفيق وراحة،  
+وإن كل خطوة قدّام  
+تكون أحسن من اللي قبلها.  
+
+كل سنة وإنتي بخير،  
+وربنا يوفقك  
+في اللي جاي كله 🤍
+</p>
+
+
+    <div class="dream-line">
+      النجاح في المجال ده محتاج عزيمة… وإنتي عندك 🤍🏃‍♀️
+    </div>
+
+    <div class="scroll-hint">
+      <span class="arrow">↓</span>
+      <span class="text">آخر حاجة</span>
+    </div>
+
+    <div class="memory-box">
+      <img src="bac.jpeg" alt="memory">
+    </div>
+
+    <button class="fixed-finish" onclick="finish()">إنهاء</button>
+  </div>
+
+</div>
+
+<!-- Final Screen -->
+<div class="overlay hidden" id="finalScreen">
+  <div class="finalBox">
+    <div class="date">Happy New Year🤍</div>
+    <div class="countdown" id="countdown">2026</div>
+  </div>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="snowCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
